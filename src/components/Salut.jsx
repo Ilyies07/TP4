@@ -1,8 +1,11 @@
-function Salut({prenom, nom, Ville}) {
+function Salut({ prenom, nom, ville }) {
     return (
         <p>
-            Bonjour {prenom} {nom} {Ville} ! Bienvenue sur ReactCamp.
+            {ville
+                ? `Bonjour ${prenom} de ${ville} ! Bienvenue sur ReactCamp.`
+                : `Bonjour ${prenom} ${nom} ! Bienvenue sur ReactCamp.`}
         </p>
     );
 }
+
 export default Salut;

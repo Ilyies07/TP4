@@ -1,8 +1,8 @@
-export default function Avatar({ prenom }) {
-    const contenu = prenom?.charAt(0).toUpperCase() || '⛔';
+export default function Avatar({ prenom, avatar }) {
+    const contenu = avatar || prenom?.charAt(0).toUpperCase() || "⛔";
 
     return (
-        <div className={"avatar"}>
+        <div className="avatar">
             {contenu}
         </div>
     );
